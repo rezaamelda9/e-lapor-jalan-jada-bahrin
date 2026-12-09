@@ -1,0 +1,6 @@
+{
+  "name": "E-Lapor Jalan Desa Jada Bahrin",
+  "description": "Aplikasi pelaporan kondisi dan kerusakan jalan warga Desa Jada Bahrin berbasis peta interaktif.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
